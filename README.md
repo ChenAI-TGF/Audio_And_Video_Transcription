@@ -3,6 +3,8 @@
 A desktop application to convert audio/video files to SRT subtitle files using OpenAI's Whisper speech recognition model. The tool supports multiple formats, progress tracking, and traditional-to-simplified Chinese conversion.
 
 
+![Main Window](screenshots/logo.png)
+
 ## Features
 
 - Supports various audio/video formats (MP4, AVI, MOV, MKV, FLV, MP3, WAV, M4A, etc.)
